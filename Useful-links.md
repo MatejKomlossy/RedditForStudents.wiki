@@ -5,3 +5,5 @@ comment structure https://dev.to/vigneshiyergithub/building-a-nested-comment-exa
 diagrami Tis inspiracia https://drive.google.com/drive/folders/1STWufWlZ3-x-e_XODb3Xp6ZK6XBbAr5b?usp=sharing
 
 internetové hlavičky: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Access-Control-Allow-Origin
+
+parser:  https://github.com/remarkjs/react-markdown
