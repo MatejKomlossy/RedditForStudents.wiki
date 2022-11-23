@@ -7,3 +7,4 @@ diagrami Tis inspiracia https://drive.google.com/drive/folders/1STWufWlZ3-x-e_XO
 internetové hlavičky: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Access-Control-Allow-Origin
 
 parser:  https://github.com/remarkjs/react-markdown
+Agregačné "toLisst()":  https://www.postgresqltutorial.com/postgresql-aggregate-functions/postgresql-array_agg/
